@@ -1,0 +1,13 @@
+CORELETTER — KIT DA APRESENTAÇÃO — 03/12/2026
+
+1. Extraia todo o ZIP para uma pasta.
+2. Abra index.html no navegador para apresentar.
+3. Abra apoio.html para o percurso narrado, exemplo de vídeo, perguntas e checklist.
+4. Abra a guia individual em outro dispositivo ou tela.
+
+O kit funciona sem internet; a aplicação online exige conexão.
+Capturas são reais e editadas; narração do percurso é sintética.
+Não há sessão autenticada no percurso de apoio.
+Guias e marcações não se sincronizam entre dispositivos.
+Não incluímos credenciais ou dados de contas.
+Teste som, vídeo e equipamento antes da apresentação.
